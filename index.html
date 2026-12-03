@@ -1,9 +1,77 @@
-<!doctype html><html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>জাতীয় যুবশক্তি | সিলেট জেলা</title><link rel="stylesheet" href="style.css"></head><body>
-<header><a class="brand" href="#"> <span class="logo">যু</span><span><b>জাতীয় যুবশক্তি</b><small>সিলেট জেলা</small></span></a><button onclick="document.querySelector('nav').classList.toggle('show')">☰</button><nav><a href="#home">হোম</a><a href="#about">পরিচিতি</a><a href="#committee">জেলা কমিটি</a><a href="#news">সংবাদ</a><a href="#gallery">গ্যালারি</a><a href="#contact">যোগাযোগ</a></nav></header>
-<section class="hero" id="home"><div><small>OFFICIAL WEBSITE · SYLHET DISTRICT</small><h1>তারুণ্যের শক্তি,<br><i>পরিবর্তনের প্রত্যয়</i></h1><p>জাতীয় যুবশক্তি, সিলেট জেলার সাংগঠনিক পরিচিতি, কার্যক্রম, সংবাদ ও আনুষ্ঠানিক তথ্যের অনলাইন প্ল্যাটফর্ম।</p><a class="btn red" href="#about">আমাদের সম্পর্কে</a> <a class="btn outline" href="#news">সর্বশেষ সংবাদ</a></div><div class="heroimg">আপনাদের নিজস্ব ছবি এখানে যুক্ত হবে<br><small>hero.jpg</small></div></section>
-<div class="ticker"><b>ঘোষণা</b> জাতীয় যুবশক্তি, সিলেট জেলার অফিসিয়াল ওয়েবসাইটে স্বাগতম।</div>
-<section id="about"><small>ABOUT US</small><h2>আমাদের সম্পর্কে</h2><p>সংগঠনের অনুমোদিত পরিচিতি, লক্ষ্য ও উদ্দেশ্য এখানে প্রকাশ করা হবে।</p><div class="cards"><article><b>০১</b><h3>সংগঠনের পরিচিতি</h3><p>সিলেট জেলার সাংগঠনিক পরিচিতি ও কাঠামো।</p></article><article><b>০২</b><h3>কার্যক্রম</h3><p>জেলা ও উপজেলা পর্যায়ের কার্যক্রম।</p></article><article><b>০৩</b><h3>যোগাযোগ</h3><p>সাংগঠনিক যোগাযোগের তথ্য।</p></article></div></section>
-<section class="pale" id="committee"><small>LEADERSHIP</small><h2>সিলেট জেলা কমিটি</h2><div class="notice">অনুমোদিত কমিটির নাম, পদবি ও ছবি যুক্ত হলে এখানে প্রকাশিত হবে।</div></section>
-<section id="news"><small>NEWS & PRESS RELEASE</small><h2>সংবাদ ও প্রেস বিজ্ঞপ্তি</h2><div class="cards"><article><div class="ph">নিজস্ব ছবি যুক্ত করুন</div><h3>সাংগঠনিক সংবাদ</h3><p>অনুমোদিত সংবাদ এখানে প্রকাশিত হবে।</p></article><article><div class="ph">নিজস্ব ছবি যুক্ত করুন</div><h3>প্রেস বিজ্ঞপ্তি</h3><p>আনুষ্ঠানিক বিবৃতি এখানে থাকবে।</p></article><article><div class="ph">নিজস্ব ছবি যুক্ত করুন</div><h3>কর্মসূচি</h3><p>কর্মসূচির তথ্য ও ছবি প্রকাশিত হবে।</p></article></div></section>
-<section class="pale" id="gallery"><small>PHOTO GALLERY</small><h2>কার্যক্রমের ছবিতে</h2><div class="gallery"><div>ছবি ০১</div><div>ছবি ০২</div><div>ছবি ০৩</div><div>ছবি ০৪</div></div></section>
-<section class="contact" id="contact"><div><small>CONTACT</small><h2>যোগাযোগ</h2><p>জাতীয় যুবশক্তি, সিলেট জেলা</p></div><p>সিলেট, বাংলাদেশ<br>ইমেইল ও ফোন নম্বর হালনাগাদ করা হবে<br>অফিসিয়াল ফেসবুক লিংক যুক্ত হবে</p></section><footer>জাতীয় যুবশক্তি, সিলেট জেলা · অফিসিয়াল ওয়েবসাইট<br>© <span id="year"></span> সর্বস্বত্ব সংরক্ষিত</footer><script src="script.js"></script></body></html>
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="জাতীয় যুবশক্তি, সিলেট জেলা">
+  <title>জাতীয় যুবশক্তি | সিলেট জেলা</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="brand">
+    <img src="assets/juboshokti-logo.jpeg" alt="জাতীয় যুবশক্তির লোগো">
+    <div><strong>জাতীয় যুবশক্তি</strong><span>সিলেট জেলা</span></div>
+  </div>
+  <button class="menu-toggle" aria-label="মেনু খুলুন" aria-expanded="false">☰</button>
+  <nav class="nav">
+    <a href="#home">হোম</a><a href="#about">আমাদের সম্পর্কে</a><a href="#committee">কমিটি</a><a href="#news">সংবাদ</a><a href="#gallery">গ্যালারি</a><a href="#contact">যোগাযোগ</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <img class="hero-photo" src="assets/july-banner.jpeg" alt="জুলাই ২০২৪-এর একটি সমাবেশের ছবি">
+  <div class="hero-shade"></div>
+  <div class="hero-copy">
+    <p class="eyebrow">জাতীয় যুবশক্তি · সিলেট জেলা</p>
+    <h1>তারুণ্যের শক্তি,<br><em>আগামীর প্রত্যয়</em></h1>
+    <p>সংগঠনের কার্যক্রম, সংবাদ, কর্মসূচি ও যোগাযোগের তথ্য এক জায়গায়।</p>
+    <a class="primary-link" href="#about">আমাদের সম্পর্কে জানুন</a>
+  </div>
+</section>
+
+<section class="intro section" id="about">
+  <div>
+    <p class="eyebrow green">আমাদের পরিচিতি</p>
+    <h2>জাতীয় যুবশক্তি, সিলেট জেলা</h2>
+    <p>এটি জাতীয় যুবশক্তি, সিলেট জেলা-এর সাংগঠনিক পরিচিতি, কার্যক্রম, সংবাদ এবং যোগাযোগের তথ্য প্রকাশের জন্য তৈরি একটি ওয়েবসাইট।</p>
+  </div>
+  <img class="org-logo" src="assets/juboshokti-logo.jpeg" alt="জাতীয় যুবশক্তির লোগো">
+</section>
+
+<section class="profile-section section">
+  <div class="profile-card">
+    <img src="assets/profile.png" alt="আবিদ আহমদ">
+    <div><p class="eyebrow">সাংগঠনিক পরিচিতি</p><h2>আবিদ আহমদ</h2><p>সদস্য সচিব, সিলেট জেলা যুবশক্তি</p></div>
+  </div>
+  <div class="partner-card">
+    <img src="assets/ncp-logo.png" alt="এনসিপির লোগো">
+    <div><h3>জাতীয় নাগরিক পার্টি (এনসিপি)</h3><p>সংশ্লিষ্ট সংগঠনের পরিচিতি</p></div>
+  </div>
+</section>
+
+<section class="section light" id="committee">
+  <p class="eyebrow green">সাংগঠনিক কাঠামো</p><h2>জেলা কমিটি</h2>
+  <p>জেলা কমিটির অনুমোদিত পূর্ণাঙ্গ তালিকা এখানে প্রকাশ করা হবে।</p>
+</section>
+
+<section class="section" id="news">
+  <p class="eyebrow green">সর্বশেষ আপডেট</p><h2>সংবাদ ও বিজ্ঞপ্তি</h2>
+  <div class="notice"><span>আপডেট</span><p>সংগঠনের সংবাদ, প্রেস বিজ্ঞপ্তি ও কর্মসূচির তথ্য শিগগিরই এখানে যুক্ত হবে।</p></div>
+</section>
+
+<section class="section light" id="gallery">
+  <p class="eyebrow green">ছবির সংগ্রহ</p><h2>কার্যক্রমের মুহূর্ত</h2>
+  <div class="gallery"><img src="assets/july-banner.jpeg" alt="সমাবেশের ছবি"><img src="assets/juboshokti-logo.jpeg" alt="জাতীয় যুবশক্তির লোগো"><img src="assets/ncp-logo.png" alt="এনসিপির লোগো"></div>
+</section>
+
+<section class="section contact" id="contact">
+  <p class="eyebrow">যোগাযোগ</p><h2>জাতীয় যুবশক্তি, সিলেট জেলা</h2>
+  <p>অফিসের ঠিকানা, ইমেইল ও যোগাযোগ নম্বর এখানে যুক্ত করা হবে।</p>
+</section>
+</main>
+<footer><img src="assets/juboshokti-logo.jpeg" alt=""><span>© জাতীয় যুবশক্তি, সিলেট জেলা</span></footer>
+<script src="script.js"></script>
+</body>
+</html>

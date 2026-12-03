@@ -1,1 +1,9 @@
-আপডেটেড সবুজ-সাদা-লাল ডিজাইন। GitHub Repository-তে index.html, style.css, script.js, news.html আপলোড করে আগের ফাইল Replace করুন। admin/index.html আলাদাভাবে admin ফোল্ডারে দিন। নিজস্ব ছবি এখন placeholder হিসেবে আছে। বাস্তব multi-admin login, database, content management ও photo upload এখনো যুক্ত নয়; এগুলোর জন্য backend/auth/database service দরকার।
+জাতীয় যুবশক্তি, সিলেট জেলা ওয়েবসাইট ফাইল
+১) index.html
+২) style.css
+৩) script.js
+৪) news.html
+৫) assets/ ফোল্ডারের চারটি ছবি
+
+GitHub Repository-তে আগের একই নামের ফাইলগুলো আপডেট করুন। assets ফোল্ডারের ভেতরের ছবিগুলোও একই নামে আপলোড করুন।
+নোট: এটি একটি static website starter. Admin login, multiple admin accounts, database ও live content management এখনো যুক্ত করা হয়নি।
