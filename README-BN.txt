@@ -1,18 +1,1 @@
-জাতীয় যুবশক্তি, সিলেট জেলা — ওয়েবসাইট স্টার্টার
-
-ফাইল:
-- index.html : হোমপেজ
-- news.html : সংবাদ বিভাগের প্রাথমিক পৃষ্ঠা
-- style.css : ডিজাইন ও মোবাইল responsive style
-- admin/index.html : Admin Dashboard-এর UI preview (কার্যকর লগইন নয়)
-
-লোকালি দেখুন:
-index.html ফাইলটি ব্রাউজারে খুলুন।
-
-ফ্রি হোস্টিং:
-GitHub Pages বা Cloudflare Pages-এ static frontend প্রকাশ করা যায়।
-নিজস্ব sylhetjuboshokti.org ডোমেইন আলাদাভাবে কিনে DNS যুক্ত করতে হবে।
-
-গুরুত্বপূর্ণ:
-এই প্যাকেজটি একটি কার্যকর static website prototype। একাধিক বাস্তব অ্যাডমিন, লগইন, সংবাদ যোগ/সম্পাদনা, ডেটাবেজ, ছবি আপলোড, অনুমোদন ব্যবস্থা এবং নিরাপত্তা এখনো যুক্ত করা হয়নি। সেগুলোর জন্য backend/database/authentication দরকার।
-প্রকাশের আগে অফিসিয়াল লোগো, অনুমোদিত কমিটি, সঠিক যোগাযোগের তথ্য এবং সংগঠনের অনুমোদিত লেখা/ছবি বসাতে হবে।
+আপডেটেড সবুজ-সাদা-লাল ডিজাইন। GitHub Repository-তে index.html, style.css, script.js, news.html আপলোড করে আগের ফাইল Replace করুন। admin/index.html আলাদাভাবে admin ফোল্ডারে দিন। নিজস্ব ছবি এখন placeholder হিসেবে আছে। বাস্তব multi-admin login, database, content management ও photo upload এখনো যুক্ত নয়; এগুলোর জন্য backend/auth/database service দরকার।
